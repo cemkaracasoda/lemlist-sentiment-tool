@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes --force)",
+      "Bash(cd /tmp)",
+      "Bash(npx create-next-app@latest lemlist-sentiment-tool-init --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Read(//tmp/**)",
+      "Bash(mkdir -p src/app/api/campaigns src/app/api/leads src/app/api/lead-detail src/app/api/analyze src/components src/lib)",
+      "Bash(mv app/* src/app/)",
+      "Bash(rm -rf app)",
+      "Bash(npx tsc:*)",
+      "Bash(curl -s -u \":c6b47599297926f99d8a18515fa2a4a8\" \"https://api.lemlist.com/api/campaigns\")",
+      "Bash(curl -sv -u \":c6b47599297926f99d8a18515fa2a4a8\" \"https://api.lemlist.com/api/campaigns\")",
+      "Bash(curl -sk -u \":c6b47599297926f99d8a18515fa2a4a8\" \"https://api.lemlist.com/api/campaigns\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\cemeg\\.claude\\projects\\c--Users-cemeg-Documents-projects-lemlist-sentiment-tool\\memory"
+    ]
+  }
+}

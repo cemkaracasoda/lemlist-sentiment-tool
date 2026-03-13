@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Lemlist Sentiment Tool
 
-## Getting Started
+A local web app that analyzes lead engagement sentiment from Lemlist campaigns using OpenAI.
 
-First, run the development server:
+## Prerequisites
+
+- Node.js 18+
+- A Lemlist account with API access
+- An OpenAI API key
+
+## Local Setup
+
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Configure environment variables
+
+```bash
+cp .env.local.example .env.local
+```
+
+Open `.env.local` and fill in your keys:
+
+```env
+LEMLIST_API_KEY=your_lemlist_api_key_here
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-4o-mini
+```
+
+**Where to find your keys:**
+- Lemlist API key: Settings → Integrations → API in your Lemlist dashboard
+- OpenAI API key: platform.openai.com → API Keys
+
+### 3. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Select campaigns** — Check one or more campaigns from the list
+2. **Select a lead** — Choose a lead from the campaigns you selected
+3. **Analyze** — Click "Analyze Lead" to run AI sentiment analysis
+4. **Review results** — See sentiment, summary, key insights, and recommended action
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+See [ARCHITECTURE.md](./ARCHITECTURE.md) for the full technical overview, data model, and implementation status.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Security Notes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- API keys are never sent to the browser — all Lemlist and OpenAI calls happen server-side via Next.js API routes
+- `.env.local` is gitignored by default and must never be committed
 
-## Deploy on Vercel
+## Scripts
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start local dev server (hot reload) |
+| `npm run build` | Build for production |
+| `npm run lint` | Run ESLint |

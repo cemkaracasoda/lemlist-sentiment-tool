@@ -1,0 +1,71 @@
+5.2 Job Titles
+This is one of the most important sections.
+Here we specify the type of roles we want to reach.
+this will usually be data, governance, quality, and management roles, such as:
+
+
+Data Management
+
+
+Data Manager
+
+
+Data Architect / Senior Data Architect / Lead Data Architect
+
+
+Data Architecture Manager / Enterprise Data Architect
+
+
+Data Governance Manager / Lead Data Governance / Data Governance
+
+
+Data Quality
+
+
+Chief Data Officer (CDO)
+
+
+Product Manager (when associated with data platforms/products)
+
+5.3 Management Level
+Also very important.
+We normally want senior people and up, for example:
+
+
+Senior, Manager, Director, VP, C-suite
+
+5.4 Account HQ Location:
+
+Alaska, US
+Arizona, US
+California, US
+Colorado, US
+Illinois, US
+Idaho, US
+Hawaii, US
+Iowa, US
+Indiana, US
+Kansas, US
+Kentucky, US
+Minnesota, US
+Missouri, US
+Montana, US
+Nebraska, US
+Nevada, US
+New Mexico, US
+North Dakota, US
+Oklahoma, US
+Oregon, US
+South Dakota, US
+Texas, US
+Utah, US
+Washington, US
+West Virginia, US
+Wisconsin, US
+Wyoming, US
+
+
+5.5 Employee Count
+1000-10000
+
+
